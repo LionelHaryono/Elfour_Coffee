@@ -1,0 +1,8 @@
+<svg width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="300" height="300" fill="#F5F5DC"/>
+<circle cx="150" cy="150" r="100" fill="#006400"/>
+<path d="M100 100 L200 100 L180 220 L120 220 Z" fill="#8B4513"/>
+<path d="M110 80 L190 80 L200 100 L100 100 Z" fill="#A0522D"/>
+<path d="M120 120 L180 120 L170 200 L130 200 Z" fill="#F5F5DC"/>
+<text x="150" y="160" font-family="Arial" font-size="14" fill="#FFFFFF" text-anchor="middle">ES KOPI PANDAN</text>
+</svg>
