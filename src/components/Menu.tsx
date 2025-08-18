@@ -4,99 +4,51 @@ import { useState } from "react";
 const coffeeItems = [
   {
     id: 1,
-    name: "EL FOUR ICED COFFEE",
-    description: "Our signature iced coffee with a smooth, rich flavor",
+    name: "Ethiopian Single Origin",
+    description: "Rich, fruity notes with a bright acidity and floral aroma",
     price: "$4.50",
-    tags: ["Signature", "Iced"],
-    image: "/images/menu/el-four-iced-coffee.svg"
+    tags: ["Single Origin", "Light Roast"],
+    image: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDMwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjOEI0NTEzIi8+CjxjaXJjbGUgY3g9IjE1MCIgY3k9IjE1MCIgcj0iODAiIGZpbGw9IiM0QTJDMTciLz4KPGNpcmNsZSBjeD0iMTUwIiBjeT0iMTUwIiByPSI2MCIgZmlsbD0iIzJEMTgxMCIvPgo8dGV4dCB4PSIxNTAiIHk9IjE2MCIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE4IiBmaWxsPSIjRjVGNURDIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Db2ZmZWU8L3RleHQ+Cjwvc3ZnPgo="
   },
   {
     id: 2,
-    name: "BUTTERSCOTCH",
-    description: "Sweet butterscotch flavor blended with our premium coffee",
-    price: "$4.75",
-    tags: ["Sweet", "Specialty"],
-    image: "/images/menu/butterscotch.svg"
+    name: "Colombian Supreme",
+    description: "Smooth, well-balanced with chocolate undertones and nutty finish",
+    price: "$4.25",
+    tags: ["Medium Roast", "Bestseller"],
+    image: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDMwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjNEEyQzE3Ii8+CjxjaXJjbGUgY3g9IjE1MCIgY3k9IjE1MCIgcj0iODAiIGZpbGw9IiMyRDE4MTAiLz4KPGNpcmNsZSBjeD0iMTUwIiBjeT0iMTUwIiByPSI2MCIgZmlsbD0iIzFBMTAwOCIvPgo8dGV4dCB4PSIxNTAiIHk9IjE2MCIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE4IiBmaWxsPSIjRjVGNURDIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Db2ZmZWU8L3RleHQ+Cjwvc3ZnPgo="
   },
   {
     id: 3,
-    name: "ICED AMERICANO",
-    description: "Bold espresso shots topped with cold water for a refreshing drink",
+    name: "Italian Espresso Blend",
+    description: "Bold, intense flavor with a perfect crema and lasting aftertaste",
     price: "$4.00",
-    tags: ["Classic", "Strong"],
-    image: "/images/menu/iced-americano.svg"
+    tags: ["Dark Roast", "Espresso"],
+    image: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDMwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjMkQxODEwIi8+CjxjaXJjbGUgY3g9IjE1MCIgY3k9IjE1MCIgcj0iODAiIGZpbGw9IiMxQTEwMDgiLz4KPGNpcmNsZSBjeD0iMTUwIiBjeT0iMTUwIiByPSI2MCIgZmlsbD0iIzBGMDgwNSIvPgo8dGV4dCB4PSIxNTAiIHk9IjE2MCIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE4IiBmaWxsPSIjRjVGNURDIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Db2ZmZWU8L3RleHQ+Cjwvc3ZnPgo="
   },
   {
     id: 4,
-    name: "ICED CAPPUCINO",
-    description: "Chilled version of the classic cappuccino with perfect milk foam",
-    price: "$4.50",
-    tags: ["Classic", "Creamy"],
-    image: "/images/menu/iced-cappucino.svg"
+    name: "Caramel Macchiato",
+    description: "Sweet and creamy with vanilla syrup and caramel drizzle",
+    price: "$5.25",
+    tags: ["Specialty", "Sweet"],
+    image: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDMwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjRDI2OTFFIi8+CjxjaXJjbGUgY3g9IjE1MCIgY3k9IjE1MCIgcj0iODAiIGZpbGw9IiNGNUY1REMiLz4KPGNpcmNsZSBjeD0iMTUwIiBjeT0iMTUwIiByPSI2MCIgZmlsbD0iI0VFRUVEQiIvPgo8dGV4dCB4PSIxNTAiIHk9IjE2MCIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMkQxODEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Db2ZmZWU8L3RleHQ+Cjwvc3ZnPgo="
   },
   {
     id: 5,
-    name: "ES KOPI PANDAN",
-    description: "Indonesian-inspired coffee with fragrant pandan flavor",
+    name: "French Vanilla Latte",
+    description: "Smooth espresso with steamed milk and French vanilla flavoring",
     price: "$5.00",
-    tags: ["Specialty", "International"],
-    image: "/images/menu/es-kopi-pandan.svg"
+    tags: ["Specialty", "Creamy"],
+    image: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDMwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjRjVGNURDIi8+CjxjaXJjbGUgY3g9IjE1MCIgY3k9IjE1MCIgcj0iODAiIGZpbGw9IiNFRUVFREIiLz4KPGNpcmNsZSBjeD0iMTUwIiBjeT0iMTUwIiByPSI2MCIgZmlsbD0iI0U2RTZEMCIvPgo8dGV4dCB4PSIxNTAiIHk9IjE2MCIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMkQxODEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Db2ZmZWU8L3RleHQ+Cjwvc3ZnPgo="
   },
   {
     id: 6,
-    name: "ICED HAZELNUT LATTE",
-    description: "Smooth espresso with milk and rich hazelnut flavor",
-    price: "$5.25",
-    tags: ["Specialty", "Nutty"],
-    image: "/images/menu/iced-hazelnut-latte.svg"
-  },
-  {
-    id: 7,
-    name: "ICED CARAMEL LATTE",
-    description: "Espresso with milk and sweet caramel, served over ice",
-    price: "$5.25",
-    tags: ["Sweet", "Bestseller"],
-    image: "/images/menu/iced-caramel-latte.svg"
-  },
-  {
-    id: 8,
-    name: "CREAM CHEESE",
-    description: "Unique coffee blend topped with creamy cheese foam",
+    name: "Mocha Delight",
+    description: "Rich chocolate and coffee blend topped with whipped cream",
     price: "$5.50",
-    tags: ["Specialty", "Creamy"],
-    image: "/images/menu/cream-cheese.svg"
-  },
-  {
-    id: 9,
-    name: "CARAMEL MACHIATO",
-    description: "Vanilla-flavored espresso with caramel drizzle and milk",
-    price: "$5.50",
-    tags: ["Sweet", "Specialty"],
-    image: "/images/menu/caramel-machiato.svg"
-  },
-  {
-    id: 10,
-    name: "KOKA ICED COFFEE",
-    description: "Special blend with a unique twist on traditional iced coffee",
-    price: "$4.75",
-    tags: ["Signature", "Refreshing"],
-    image: "/images/menu/koka-iced-coffee.svg"
-  },
-  {
-    id: 11,
-    name: "ICED LATTE",
-    description: "Classic espresso with cold milk over ice",
-    price: "$4.50",
-    tags: ["Classic", "Bestseller"],
-    image: "/images/menu/iced-latte.svg"
-  },
-  {
-    id: 12,
-    name: "ES KOPI GULA AREN",
-    description: "Indonesian palm sugar coffee served cold with a rich caramel-like sweetness",
-    price: "$5.25",
-    tags: ["Specialty", "International"],
-    image: "/images/menu/es-kopi-gula-aren.svg"
+    tags: ["Specialty", "Chocolate"],
+    image: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDMwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjNjQyODE4Ii8+CjxjaXJjbGUgY3g9IjE1MCIgY3k9IjE1MCIgcj0iODAiIGZpbGw9IiM0QTJDMTciLz4KPGNpcmNsZSBjeD0iMTUwIiBjeT0iMTUwIiByPSI2MCIgZmlsbD0iIzJEMTgxMCIvPgo8dGV4dCB4PSIxNTAiIHk9IjE2MCIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE4IiBmaWxsPSIjRjVGNURDIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Db2ZmZWU8L3RleHQ+Cjwvc3ZnPgo="
   }
 ];
 
@@ -164,7 +116,6 @@ export default function Menu() {
                   alt={item.name}
                   width={300}
                   height={300}
-                  unoptimized
                   className="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-110"
                 />
                 {/* Price Tag */}
